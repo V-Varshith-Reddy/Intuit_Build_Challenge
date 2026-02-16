@@ -1,0 +1,24 @@
++==========================================================+
+|              TEXT DOCUMENT ANALYSIS REPORT               |
++==========================================================+
+| SUMMARY STATISTICS                                       |
++----------------------------------------------------------+
+| Total Word Count                                     546 |
+| Unique Word Count                                    398 |
+| Average Word Length                           7.84 chars |
+| Longest Word                            disproportionate |
+| Most Frequent Word                          'code' (11x) |
++==========================================================+
+| TOP 10 MOST FREQUENT WORDS                               |
++----------------------------------------------------------+
+|  1. code                                  11 occurrences |
+|  2. applications                           8 occurrences |
+|  3. data                                   8 occurrences |
+|  4. developers                             8 occurrences |
+|  5. development                            8 occurrences |
+|  6. software                               6 occurrences |
+|  7. while                                  6 occurrences |
+|  8. across                                 5 occurrences |
+|  9. design                                 5 occurrences |
+| 10. testing                                5 occurrences |
++==========================================================+

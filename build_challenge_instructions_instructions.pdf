@@ -1,0 +1,545 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 3992
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 20 Tf
+23. TL
+0 g
+56.6929133858267775 785.1970866141732586 Td
+(Build Challenge Instructions) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 756.8506299212598378 Td
+(Review the requirements and submit your completed challenge) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 708.6616535433070112 Td
+(Overview) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 685.9844881889763428 Td
+(Complete the coding challenge assignments using Java or Python. Each assignment tests specific) Tj
+T* (programming competencies and should be implemented with best practices.) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 629.291574803149615 Td
+(Implementation Steps) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 606.614409448818833 Td
+(• Create new Java or Python project in IDE) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 583.9372440944881646 Td
+(• Implement required classes and/or files) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 561.2600787401574962 Td
+(• Write comprehensive unit tests) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 538.5829133858267141 Td
+(• Document code with comments) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 493.2285826771653205 Td
+(Assignment 1) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 470.5514173228345953 Td
+(• Required: true) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 447.8742519685038701 Td
+(• Languages:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 425.1970866141731449 Td
+(•   - java) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 402.5199212598424765 Td
+(•   - python) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 379.8427559055117513 Td
+(• Short Description: Build an employee payroll calculator with tax and deduction rules) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 357.1655905511810261 Td
+(• Testing Objectives:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 334.4884251968503008 Td
+(•   - Object-oriented design) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 311.8112598425195756 Td
+(•   - Arithmetic calculations with precision) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 289.1340944881889072 Td
+(•   - Conditional business logic) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 266.4569291338582389 Td
+(•   - Enum/Constant usage) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 243.7797637795274568 Td
+(• Detailed Description: Build a payroll calculator that computes monthly salary for employees) Tj
+T* (based on their type and applicable deductions. The system must support three employee types:) Tj
+T* (FULL_TIME \(fixed monthly salary\), PART_TIME \(hourly rate × hours worked, max 120) Tj
+T* (hours/month\), and CONTRACTOR \(daily rate × days worked\). Apply these tax brackets to gross) Tj
+T* (salary: 0% for first $1000, 10% for $1001-$3000, 20% for $3001-$5000, 30% above $5000.) Tj
+T* (Deductions include: health insurance \($150 flat, only for FULL_TIME\), retirement contribution) Tj
+T* (\(5% of gross, optional flag per employee\), and union dues \($50 flat if employee is union) Tj
+T* (member\). Implement classes: Employee \(id, name, employeeType, payRate, isUnionMember,) Tj
+T* (hasRetirement\), PaySlip \(employee, grossPay, taxAmount, deductions map, netPay\), and) Tj
+T* (PayrollProcessor. The PayrollProcessor must provide: calculateGrossPay\(employee,) Tj
+T* (hoursOrDays\), calculateTax\(grossPay\), calculateDeductions\(employee, grossPay\),) Tj
+T* (generatePaySlip\(employee, hoursOrDays\), and processMonthlyPayroll\(employeeList\). Round all) Tj
+T* (currency values to 2 decimal places. Demonstrate with at least 6 employees covering all types) Tj
+T* (and deduction combinations.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 3477
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 785.1970866141732586 Td
+(Assignment 2) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 762.5199212598424765 Td
+(• Required: true) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 739.8427559055118081 Td
+(• Languages:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 717.1655905511811397 Td
+(•   - java) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 694.4884251968503577 Td
+(•   - python) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 671.8112598425196893 Td
+(• Short Description: Analyze a text document and generate word frequency statistics) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 649.1340944881889072 Td
+(• Testing Objectives:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 626.4569291338582389 Td
+(•   - File I/O operations) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 603.7797637795274568 Td
+(•   - String manipulation and parsing) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 581.1025984251967884 Td
+(•   - Map/Dictionary operations) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 558.42543307086612 Td
+(•   - Sorting and ranking) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 535.748267716535338 Td
+(• Detailed Description: Create a text document analyzer that reads a plain text file and generates) Tj
+T* (comprehensive word statistics. The analyzer must: \(1\) Read the input file and normalize text by) Tj
+T* (converting to lowercase and removing punctuation \(keep only alphanumeric characters and) Tj
+T* (spaces\), \(2\) Tokenize the text into individual words, ignoring words with fewer than 3 characters,) Tj
+T* (\(3\) Count the frequency of each unique word and store in a map/dictionary, \(4\) Exclude common) Tj
+T* (stop words \(provide a list of at least 20: the, and, is, at, which, on, a, an, as, are, was, were,) Tj
+T* (been, be, have, has, had, do, does, did\), \(5\) Calculate statistics: total word count, unique word) Tj
+T* (count, average word length, longest word, and most frequent word. Implement classes:) Tj
+T* (TextReader \(reads and normalizes file content\), WordCounter \(tokenizes and counts) Tj
+T* (frequencies\), and StatisticsReport \(generates formatted output\). Provide methods:) Tj
+T* (getTopNWords\(n\) returning the n most frequent words sorted by count descending,) Tj
+T* (getWordsStartingWith\(prefix\) returning matching words sorted alphabetically, and) Tj
+T* (exportReport\(outputFilePath\) writing all statistics to a formatted text file. Include a sample text) Tj
+T* (file of at least 500 words for testing.) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 269.2915748031495013 Td
+(Deliverables) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 246.614409448818833 Td
+(• Private GitHub repository URL where you are the collaborator) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 223.9372440944881646 Td
+(• Complete source code including config files if any) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 201.2600787401573825 Td
+(• Unit tests for all core methods) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+70.8661417322834666 178.5829133858267141 Td
+(• README with setup instructions, sample input/output, and assumptions documented) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 3.0.4)
+/CreationDate (D:20260206003929+05'30')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000007862 00000 n 
+0000009687 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000004196 00000 n 
+0000004333 00000 n 
+0000007925 00000 n 
+0000008050 00000 n 
+0000008180 00000 n 
+0000008313 00000 n 
+0000008451 00000 n 
+0000008575 00000 n 
+0000008704 00000 n 
+0000008836 00000 n 
+0000008972 00000 n 
+0000009100 00000 n 
+0000009227 00000 n 
+0000009356 00000 n 
+0000009489 00000 n 
+0000009591 00000 n 
+0000009937 00000 n 
+0000010023 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <5C6B218B5F5CF7D1EB550445F54F93BD> <5C6B218B5F5CF7D1EB550445F54F93BD> ]
+>>
+startxref
+10127
+%%EOF
